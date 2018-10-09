@@ -1,5 +1,5 @@
 ## How do we install
-```bash
+```sh
 > git clone https://github.com/Nordes/HoNoSoFt.DotNet.Web.Spa.ProjectTemplates.git
 > cd HoNoSoFt.DotNet.Web.Spa.ProjectTemplates
 > cd content
