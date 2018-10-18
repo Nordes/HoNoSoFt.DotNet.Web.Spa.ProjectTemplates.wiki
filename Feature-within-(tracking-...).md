@@ -34,3 +34,13 @@
 - [x] Add some badges
 
 > JQuery is not part of this, we want to avoid such a big library. I think most of the work can be done without it.
+
+### Page filling
+- Keep register/login for the last part.
+
+## Idea of improvement
+- Make a template with authentication
+  - Make it with authentication? (Google?/O365?)
+- Create a template for SignalR integration (Should I)
+- Extra reading (template) : https://docs.microsoft.com/en-us/dotnet/core/tutorials/create-custom-template
+
