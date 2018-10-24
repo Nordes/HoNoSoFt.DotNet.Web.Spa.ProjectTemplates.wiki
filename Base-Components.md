@@ -14,6 +14,7 @@ There's a hidden, or not so visible feature implemented in the **ClientApp/app.j
 
 1. Remove the base text
 2. Separate using Capitals letters and then add an hyphen
+3. Put everything in lower-case
 
 > **Important:** That feature is enabled ONLY for the files found within the folders and sub-folders of `ClientApp\components\`.
 
