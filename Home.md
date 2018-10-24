@@ -5,7 +5,7 @@ Welcome to the HoNoSoFt.DotNet.Web.Spa.ProjectTemplates wiki!
 - [Automated availability of base components](Automated-availability-of-base-components)
 
 # Guide
-- [How to customize your icons](How to customize your icons) (Using Fontello)
+- [How to customize your icons](How-to-customize-your-icons) (Using Fontello)
 
 # Release notes
-Simply go on the [Release notes](Release Notes) page.
+Simply go on the [Release notes](Release-Notes) page.
