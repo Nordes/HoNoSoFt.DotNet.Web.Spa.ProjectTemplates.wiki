@@ -7,8 +7,10 @@ Welcome to the HoNoSoFt.DotNet.Web.Spa.ProjectTemplates wiki!
 
 ## All templates
 - [Getting started](Getting-Started) (How to start ;))
-- [Base components](Base-Components) (Cover: What it is and how to use)
-- [How to customize your icons](How-to-customize-your-icons) (Using Fontello)
+- [Base components](Base-Components) (Cover: What are they and how to them)
+- [How to customize your icons](How-to-customize-your-icons) (Using [Fontello](http://fontello.com/) libary)
+
+## vuejs-picnic
 - [How to add swagger](How-to-add-swagger) (Plain and simple)
 
 ## vuejs-picnic-table
