@@ -9,6 +9,7 @@ Welcome to the HoNoSoFt.DotNet.Web.Spa.ProjectTemplates wiki!
 - [Getting started](Getting-Started) (How to start ;))
 - [Base components](Base-Components) (Cover: What are they and how to them)
 - [How to customize your icons](How-to-customize-your-icons) (Using [Fontello](http://fontello.com/) libary)
+- [ESLint](eslint-details) (Details on what is setup)
 
 ## vuejs-picnic
 - [How to add swagger](How-to-add-swagger) (Plain and simple)
