@@ -1,4 +1,9 @@
 This is only for simple release notes.
+# 1.3.8
+- **Bugfix** Routes were not behaving properly in the picnictable due to the language
+- **Bugfix** Glitch with article tags showing over the overlay
+- **New** Translation in French is complete (no more will be done, JP is there, but at a minimum)
+- **Updated** Appveyor build is now fully automated
 
 # 1.3.0
 ## Summary
