@@ -1,17 +1,17 @@
 This is only for simple release notes.
 # 1.4.0 (November 27th 2018)
-- **New** [#37] Update the `icon` component to allow spinner/animation. Example also added in Fetch-data with a fake delay.
-- **New** [#13] Dockerfile are now available for local build and also they are deployed with a sample on Hub docker (need to still be improved for automation).
+- **New** [#37](https://github.com/Nordes/HoNoSoFt.DotNet.Web.Spa.ProjectTemplates/issues/37) Update the `icon` component to allow spinner/animation. Example also added in Fetch-data with a fake delay.
+- **New** [#13](https://github.com/Nordes/HoNoSoFt.DotNet.Web.Spa.ProjectTemplates/issues/13) Dockerfile are now available for local build and also they are deployed with a sample on Hub docker (need to still be improved for automation).
 - **New** The launch setting was not committed. However, it's quite useful when you want to deploy. It allow to make some setups (even if you run in develop local). 
-- **New** [#35] Make the configuration possible for the Base URI path when using Nginx or different URI than `/` (i.e.: `/myApp`)
+- **New** [#35](https://github.com/Nordes/HoNoSoFt.DotNet.Web.Spa.ProjectTemplates/issues/35) Make the configuration possible for the Base URI path when using Nginx or different URI than `/` (i.e.: `/myApp`)
 - **New** AppVeyor, better integration for automatic deployment (Azure + Nuget package)
-- **Update** [#32] Home page improvement (links and text)
-- **Update** [#27] Add translations En/Fr (Japanese I will require a real translator ;))
+- **Update** [#32](https://github.com/Nordes/HoNoSoFt.DotNet.Web.Spa.ProjectTemplates/issues/32) Home page improvement (links and text)
+- **Update** [#27](https://github.com/Nordes/HoNoSoFt.DotNet.Web.Spa.ProjectTemplates/issues/27) Add translations En/Fr (Japanese I will require a real translator ;))
 - **Update** Readme.md for some change in the documentation (size, docker, etc.)
 - **Update** NPM packages updated
 - **Update** Eslint have been executed also on the build file. It was not yet formatted properly
-- **Update** [#33] Make the startup easier to customize using extension methods instead of everything in the same file.
-- **BugFix** CSS Glitches have been fixed (some element were showing hover instead of under when having the menu expanding in small resolution)
+- **Update** [#33](https://github.com/Nordes/HoNoSoFt.DotNet.Web.Spa.ProjectTemplates/issues/33) Make the startup easier to customize using extension methods instead of everything in the same file.
+- **BugFix** [#31](https://github.com/Nordes/HoNoSoFt.DotNet.Web.Spa.ProjectTemplates/issues/31) CSS Glitches have been fixed (some element were showing hover instead of under when having the menu expanding in small resolution)
 - **BugFix** Fix naming issue related to unix build (Capital and small letters matters)
 
 # 1.3.8
